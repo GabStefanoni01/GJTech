@@ -1,0 +1,1 @@
+export function SiteFooter(){return <footer><div className="container footer-inner"><span>© 2026 GJTech. Todos os direitos reservados.</span><div className="socials"><a href="https://www.linkedin.com" aria-label="LinkedIn da GJTech">in</a><a href="https://www.instagram.com" aria-label="Instagram da GJTech">◎</a><a href="/privacidade">Privacidade</a></div></div></footer>}

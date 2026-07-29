@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { Menu } from "../components/menu";
+import { ThemeToggle } from "../components/theme-toggle";
+export default function Produtos(){return <main><a className="skip-link" href="#conteudo">Pular para o conteúdo</a><header className="inner-header"><div className="container nav"><Link className="brand dark-brand" href="/">GJ<span>Tech</span></Link><div className="header-actions"><ThemeToggle/><Menu/></div></div></header><section id="conteudo" className="leadership"><div className="container"><p className="eyebrow teal">Produtos</p><h1>Tecnologia que cria novas possibilidades.</h1><p className="lead neutral">Conheça os produtos digitais desenvolvidos pela GJTech.</p><nav className="product-menu" aria-label="Produtos GJTech"><Link href="/produtos/norte"><span>N</span><div><h2>Nórte</h2><p>Descoberta, evolução e decisões de carreira mais conscientes para jovens.</p></div><b>→</b></Link></nav></div></section></main>}

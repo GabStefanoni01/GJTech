@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { Menu } from "../components/menu";
+import { ThemeToggle } from "../components/theme-toggle";
+
+export default function Sobre() { return <main><a className="skip-link" href="#conteudo">Pular para o conteúdo</a><header className="inner-header"><div className="container nav"><Link className="brand dark-brand" href="/">GJ<span>Tech</span></Link><div className="header-actions"><ThemeToggle /><Menu /></div></div></header><section id="conteudo" className="leadership"><div className="container"><p className="eyebrow teal">Sobre a GJTech</p><h1>Tecnologia que aproxima pessoas do seu potencial.</h1><p className="lead neutral">Criamos produtos digitais com propósito: simples de usar, relevantes para as pessoas e capazes de gerar transformação.</p><div className="leadership-values"><article><h3>Propósito</h3><p>Construir soluções que ampliem possibilidades e criem impacto positivo.</p></article><article><h3>Clareza</h3><p>Traduzir desafios complexos em experiências úteis e acessíveis.</p></article><article><h3>Evolução</h3><p>Usar tecnologia e inteligência artificial de maneira responsável.</p></article></div></div></section></main>; }
